@@ -1,0 +1,6 @@
+[submodule "User-site"]
+	path = User-site
+	url = https://github.com/MinDag0612/User-site.git
+[submodule "Attacker-server"]
+	path = Attacker-server
+	url = https://github.com/MinDag0612/attacker-server.git
